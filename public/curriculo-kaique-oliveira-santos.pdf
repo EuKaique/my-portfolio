@@ -1,0 +1,61 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /Lang (pt-BR) >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 4 0 R /B 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 2070 >>
+stream
+BT /B 28 Tf 48 791 Td (Kaique Oliveira Santos) Tj ET
+BT /R 13 Tf 48 758 Td (Desenvolvedor Front-end | React, Next.js e TypeScript) Tj ET
+BT /R 11 Tf 48 740 Td (kaiqueols75@gmail.com | github.com/EuKaique | eukaique.vercel.app) Tj ET
+BT /B 14 Tf 48 712 Td (Experiência profissional) Tj ET
+BT /B 12 Tf 48 686 Td (BASF) Tj ET
+BT /R 11 Tf 48 669 Td (Desenvolvedor Front-end | abr. 2024 – atual) Tj ET
+BT /R 11 Tf 48 653 Td (- Desenvolvo aplicações corporativas com React, Next.js e TypeScript, incluindo) Tj ET
+BT /R 11 Tf 48 637 Td (interfaces reutilizáveis para campanhas, vouchers e programas de fidelidade.) Tj ET
+BT /R 11 Tf 48 621 Td (- Implemento e mantenho micro-frontends, integro APIs REST e fluxos de SSO e gerencio) Tj ET
+BT /R 11 Tf 48 605 Td (estado com Zustand.) Tj ET
+BT /R 11 Tf 48 589 Td (- Escrevo testes automatizados e contribuo para a evolução de pipelines CI/CD no Azure) Tj ET
+BT /R 11 Tf 48 573 Td (DevOps.) Tj ET
+BT /B 12 Tf 48 550 Td (DuoSystem Inteligência em Saúde) Tj ET
+BT /R 11 Tf 48 533 Td (Analista Programador | jul. 2022 – fev. 2024) Tj ET
+BT /R 11 Tf 48 517 Td (- Corrigi falhas e implementei melhorias no sistema de saúde conforme as necessidades) Tj ET
+BT /R 11 Tf 48 501 Td (dos clientes.) Tj ET
+BT /B 12 Tf 48 478 Td (Tesis Tecnologia e Qualidade em Engenharia) Tj ET
+BT /R 11 Tf 48 461 Td (Analista Programador Jr. | ago. 2021 – mar. 2022) Tj ET
+BT /R 11 Tf 48 445 Td (- Mantive um sistema legado em PHP, com correções, melhorias e extração de dados para) Tj ET
+BT /R 11 Tf 48 429 Td (clientes.) Tj ET
+BT /B 14 Tf 48 401 Td (Projetos selecionados) Tj ET
+BT /R 11 Tf 48 382 Td (MFE Debugger - Investigar falhas em interfaces compostas por micro-frontends.) Tj ET
+BT /R 11 Tf 48 366 Td (CodeAtlasRepo - Entender a estrutura de um repositório ao conhecer uma base de código.) Tj ET
+BT /R 11 Tf 48 350 Td (Voorstel - Criar, enviar e acompanhar propostas comerciais em um único fluxo.) Tj ET
+BT /B 14 Tf 48 322 Td (Formação acadêmica) Tj ET
+BT /R 11 Tf 48 303 Td (Ciência da Computação | Universidade Paulista \(UNIP\) | 2014-2017) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000072 00000 n 
+0000000129 00000 n 
+0000000263 00000 n 
+0000000360 00000 n 
+0000000462 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2584
+%%EOF
